@@ -9,6 +9,8 @@ PROFILE_DATA = {
     "title": "Fullstack Developer",
     "dob": "01/06/2005",
     "father_name": "Manoj Tarudkar",
+    "email": "setutarudkar@gmail.com",
+    "phone": "+91 7566991075",
     "about": "Passionate Fullstack Developer eager to build scalable web applications and explore new technologies. Currently pursuing my B.Tech in CSE with strong foundational skills in Python and modern JavaScript frameworks.",
     "profile_picture": "images/profile.png",
     "education": [
@@ -43,7 +45,7 @@ PROFILE_DATA = {
         }
     ],
     "socials": [
-        {"platform": "GitHub", "url": "https://github.com/divyanshu", "icon": "fab fa-github"},
+        {"platform": "GitHub", "url": "https://github.com/divyanshutarudkar-lab", "icon": "fab fa-github"},
         {"platform": "LinkedIn", "url": "https://linkedin.com/in/divyanshu", "icon": "fab fa-linkedin-in"}
     ]
 }

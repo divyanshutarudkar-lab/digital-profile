@@ -58,6 +58,8 @@
                     <div class="personal-info">
                         <p><strong>DOB:</strong> {{ profile.dob }}</p>
                         <p><strong>Father's Name:</strong> {{ profile.father_name }}</p>
+                        <p><strong>Email:</strong> <a href="mailto:{{ profile.email }}" style="color: inherit; text-decoration: none;">{{ profile.email }}</a></p>
+                        <p><strong>Mobile:</strong> <a href="tel:{{ profile.phone }}" style="color: inherit; text-decoration: none;">{{ profile.phone }}</a></p>
                     </div>
                     <div class="hero-buttons">
                         <a href="#contact" class="btn btn-primary">Hire Me</a>
